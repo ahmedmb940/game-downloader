@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOIDRUNNER — Téléchargez le jeu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Bruit de fond + grille -->
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark">AH</span>
+          <span class="brand-name">AHMEDMB</span>
+        </a>
+        <nav class="nav">
+          <a href="#about">Le jeu</a>
+          <a href="#specs">Configuration</a>
+          <a href="#download">Télécharger</a>
+        </nav>
+        <a href="#download" class="nav-cta">Télécharger</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-inner">
+          <p class="eyebrow"><span class="dot"></span>Disponible sur Windows</p>
+          <h1 class="hero-title">Mine<span class="accent">craft.</span></h1>
+          <p class="hero-sub">
+            Développé par Mojang Studios, Minecraft est un jeu vidéo en monde
+            ouvert qui a marqué l'histoire du jeu vidéo par sa simplicité et sa
+            liberté créative. Chaque monde est généré de façon procédurale,
+            offrant des paysages, biomes et structures uniques à chaque partie.
+            Les joueurs peuvent extraire des ressources, fabriquer des outils et
+            objets via un système de craft, construire des structures allant de
+            simples cabanes à des châteaux complexes, et affronter des créatures
+            hostiles comme les zombies, squelettes ou Creepers. Disponible sur
+            PC, consoles et mobile, Minecraft propose aussi un riche écosystème
+            de mods et de serveurs communautaires qui enrichissent l'expérience
+            de jeu.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://www.mediafire.com/file/smfx6pxo4got1wd/TLauncher-Installer-1.9.5.1.exe/file"
+              class="btn btn-primary"
+            >
+              <span class="btn-scan"></span>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 3v14m0 0l-5-5m5 5l5-5M5 21h14" />
+              </svg>
+              Télécharger pour Windows
+            </a>
+            <a href="#about" class="btn btn-ghost">Voir le jeu ↓</a>
+          </div>
+          <p class="hero-meta">Version 1.4.2 · 8.2 Go · Gratuit</p>
+        </div>
+        <div class="hero-frame">
+          <div class="hero-frame-bar">
+            <span></span><span></span><span></span>
+            <span class="frame-label">capture_001.feed</span>
+          </div>
+          <div class="hero-frame-art" aria-hidden="true">
+            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#14171c" />
+                  <stop offset="100%" stop-color="#0a0b0d" />
+                </linearGradient>
+                <linearGradient id="glowGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#FF4D2E" stop-opacity="0.9" />
+                  <stop offset="100%" stop-color="#FF4D2E" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+              <rect width="600" height="380" fill="url(#skyGrad)" />
+              <g opacity="0.5" stroke="#2a2e35" stroke-width="1">
+                <line x1="0" y1="60" x2="600" y2="60" />
+                <line x1="0" y1="140" x2="600" y2="140" />
+                <line x1="0" y1="220" x2="600" y2="220" />
+                <line x1="0" y1="300" x2="600" y2="300" />
+              </g>
+              <polygon
+                points="80,380 140,160 220,180 260,380"
+                fill="#15181d"
+                stroke="#2c3038"
+                stroke-width="1.5"
+              />
+              <polygon
+                points="240,380 320,90 420,120 460,380"
+                fill="#1b1f25"
+                stroke="#33373f"
+                stroke-width="1.5"
+              />
+              <polygon
+                points="420,380 470,200 560,220 600,260 600,380"
+                fill="#11141a"
+                stroke="#2c3038"
+                stroke-width="1.5"
+              />
+              <circle cx="430" cy="120" r="70" fill="url(#glowGrad)" />
+              <circle cx="430" cy="120" r="10" fill="#FF4D2E" />
+              <g fill="#E8E6E1" opacity="0.85">
+                <circle cx="150" cy="40" r="1.4" />
+                <circle cx="510" cy="60" r="1.2" />
+                <circle cx="60" cy="100" r="1.1" />
+                <circle cx="330" cy="30" r="1.3" />
+                <circle cx="560" cy="150" r="1.1" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="about">
+        <div class="section-head">
+          <p class="eyebrow">Le jeu</p>
+          <h2>Trois piliers, une chute</h2>
+        </div>
+        <div class="about-grid">
+          <article class="about-card">
+            <span class="about-icon">⌖</span>
+            <h3>Exploration verticale</h3>
+            <p>
+              Des structures orbitales effondrées, traversées du sommet aux
+              fondations. Chaque niveau se lit comme une carte qu'on déplie en
+              tombant.
+            </p>
+          </article>
+          <article class="about-card">
+            <span class="about-icon">◇</span>
+            <h3>Physique de chute libre</h3>
+            <p>
+              Le grappin et le wingsuit transforment la gravité en outil de
+              déplacement. La vitesse devient une ressource à gérer, pas un
+              décor.
+            </p>
+          </article>
+          <article class="about-card">
+            <span class="about-icon">▣</span>
+            <h3>Récits environnementaux</h3>
+            <p>
+              Aucun journal de quête. L'histoire se lit dans les ruines, les
+              transmissions interceptées et ce que les habitants ont laissé
+              derrière eux.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery">
+        <div class="section-head">
+          <p class="eyebrow">Captures</p>
+          <h2>Aperçu du monde</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gshot gshot-1"><span>screenshot_01.png</span></div>
+          <div class="gshot gshot-2"><span>screenshot_02.png</span></div>
+          <div class="gshot gshot-3"><span>screenshot_03.png</span></div>
+        </div>
+        <p class="gallery-note">
+          Remplacez ces blocs par vos vraies images (voir commentaires dans le
+          HTML).
+        </p>
+      </section>
+
+      <!-- SPECS -->
+      <section id="specs" class="specs">
+        <div class="section-head">
+          <p class="eyebrow">Configuration</p>
+          <h2>Ce qu'il faut pour tourner</h2>
+        </div>
+        <div class="specs-grid">
+          <div class="specs-col">
+            <h3>Minimum</h3>
+            <ul class="specs-list">
+              <li><span>OS</span><span>Windows 10 64 bits</span></li>
+              <li><span>Processeur</span><span>Intel i5-6600K</span></li>
+              <li><span>Mémoire</span><span>8 Go RAM</span></li>
+              <li><span>Graphique</span><span>GTX 1060 6 Go</span></li>
+              <li><span>Stockage</span><span>10 Go disponibles</span></li>
+            </ul>
+          </div>
+          <div class="specs-col specs-col-rec">
+            <h3>Recommandée</h3>
+            <ul class="specs-list">
+              <li><span>OS</span><span>Windows 11 64 bits</span></li>
+              <li><span>Processeur</span><span>Intel i7-10700K</span></li>
+              <li><span>Mémoire</span><span>16 Go RAM</span></li>
+              <li><span>Graphique</span><span>RTX 3070</span></li>
+              <li><span>Stockage</span><span>10 Go SSD</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOWNLOAD -->
+      <section id="download" class="download">
+        <div class="download-panel">
+          <p class="eyebrow">Téléchargement</p>
+          <h2>Prêt à sauter ?</h2>
+          <p class="download-sub">
+            Installateur Windows signé. Aucune création de compte requise.
+          </p>
+
+          <a
+            href="#"
+            class="btn btn-primary btn-large"
+            id="download-btn"
+            download
+          >
+            <span class="btn-scan"></span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M12 3v14m0 0l-5-5m5 5l5-5M5 21h14" />
+            </svg>
+            mezel ma7therch
+          </a>
+
+          <div class="download-info">
+            <div>
+              <span class="label">Version</span><span class="value">1.4.2</span>
+            </div>
+            <div>
+              <span class="label">Taille</span><span class="value">??Go</span>
+            </div>
+            <div>
+              <span class="label">SHA-256</span
+              ><span class="value mono">a3f9…21be</span>
+            </div>
+          </div>
+          <p class="download-fineprint">
+            ⚠️ Remplacez le lien du bouton ci-dessus par votre vrai lien de
+            téléchargement dans <code>script.js</code> (variable
+            <code>DOWNLOAD_URL</code>).
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>© 2026 Studio Fictif. Tous droits réservés.</span>
+        <div class="footer-links">
+          <a href="#">Discord</a>
+          <a href="#">Twitter / X</a>
+          <a href="#">Site du studio</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
